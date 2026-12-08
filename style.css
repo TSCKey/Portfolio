@@ -351,6 +351,37 @@ section {
 }
 
 
+.project-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.placeholder-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    color: #fff;
+    transition: transform 0.4s ease;
+}
+.project-card:hover .placeholder-content { transform: scale(1.05); }
+.placeholder-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+.placeholder-keys { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+.placeholder-keys kbd {
+    font-family: 'Space Grotesk', sans-serif;
+    padding: 4px 10px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-bottom-width: 3px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+}
+
 .project-img-asset {
     width: 100%;
     height: 100%;

@@ -1,4 +1,4 @@
-# Omar Abulebda — Software Engineer
+# Omar Abulebdah — Software Engineer
 
 A modern, responsive, and animated personal portfolio website built with HTML, CSS, and JavaScript.
 
